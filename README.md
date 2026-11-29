@@ -1,2 +1,2 @@
 # leetcode_problems
-my all solved leetcode problems..
+I all solved leetcode problems..
